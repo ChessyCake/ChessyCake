@@ -1,14 +1,21 @@
-<h1 align="center">Hi 👋, I'm Harsh Raj Minj</h1>
-<h3 align="center">A passionate student who is exploring and learning tech!</h3>
+# Hey, I'm Harsh Raj Minj 👋
 
-- 🌱 I’m currently learning **React, and Node.js**
+**CSE Student | Developer | Curious Builder**
 
-- 👨‍💻 All of my projects are available at [harshrajminj.dev](https://harshrajminj.dev)
+I'm a Computer Science student who enjoys building things, solving problems, and exploring how technology works.
 
-- 😊 I'm always open to work!
-<h3 align="left">Languages and Tools:</h3>
-<a href="https://skillicons.dev" target="_blank">
-  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,react,nodejs" />
-</a>
+- 🌱 Currently exploring **Go, Backend Engineering & Systems Programming**.
+- 💻 Interested in **Web Development, Competitive Programming & Open Source**.
+- 🛠️ I love turning ideas into working projects.
+- 🌐 Portfolio: [harshrajminj.dev](https://harshrajminj.dev)
+- 🤝 Always open to interesting ideas and collaborations.
 
- 
+### Languages & Tools
+
+[![My Skills](https://skillicons.dev/icons?i=cpp,go,js,ts,react,nextjs,nodejs,express,postgres,mongodb,git,github,linux)](https://skillicons.dev)
+
+---
+
+<p align="center">
+  <i>Building, breaking, learning, and building again.</i>
+</p>
